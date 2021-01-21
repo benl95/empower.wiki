@@ -3,6 +3,8 @@
 * **[Debriefing](https://github.com/benl95/empower/wiki/Debriefing)**
 * **[Concept](https://github.com/benl95/empower/wiki/Concept)**
 
+**Main functionalities**
+
 **Week 4**
 
 * **[Finding and selecting data](https://github.com/benl95/empower/wiki/Finding-and-selecting-data)**
@@ -12,4 +14,4 @@
 
 **Week 5**
 
-* **[Trying to visualize a donut chart]()**
+* **[Trying to visualize a donut chart](https://github.com/benl95/empower/wiki/Trying-to-visualize-a-donut-chart)**
