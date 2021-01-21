@@ -6,5 +6,5 @@
 **Week 4**
 
 * **[Finding and selecting data](https://github.com/benl95/empower/wiki/Finding-and-selecting-data)**
-* **[Creating a style guide for the components]()**
+* **[Creating a style guide for the components](https://github.com/benl95/empower/wiki/Creating-a-style-guide)**
 * **[Creating a map visualization]()**
