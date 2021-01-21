@@ -1,6 +1,7 @@
 To create the map visualization GeoJSON about the Netherlands is necessary. For GeoJSON data I will be using the following datasets that provides longitudes and latitudes of the provinces and municipalities Netherlands that are needed to create the visualization. 
 
 * [GeoJSON Data for the provinces of holland](https://cartomap.github.io/nl/wgs84/provincie_2020.geojson) 
+* [GeoJSON Data for the municipalities of holland](https://cartomap.github.io/nl/rd/gemeente_2016.topojson)
 
 Example data:
 
