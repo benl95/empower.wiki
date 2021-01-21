@@ -15,3 +15,4 @@
 **Week 5**
 
 * **[Trying to visualize a donut chart](https://github.com/benl95/empower/wiki/Trying-to-visualize-a-donut-chart)**
+* **[Creating a dynamic scoreboard component]()**
