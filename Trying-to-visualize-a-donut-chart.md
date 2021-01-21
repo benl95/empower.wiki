@@ -37,3 +37,22 @@ To create the donut chart I used the `d3.pie()` function to draw the pie chart. 
 
 ```
 
+To visualize the data in SVG I imported the SVG image and turned the SVG into a component to render it to the screen. For this I used the package `SVGR`. 
+
+The component is then rendered to the screen as shown below:
+
+```js
+
+class SpecificData extends React.Component {
+	render() {
+		return (
+			<div className="dataContainer">
+				<h1>Flevoland</h1>
+				<SvgSpecificData width={275} height={1000} />
+			</div>
+		);
+	}
+}
+
+```
+
